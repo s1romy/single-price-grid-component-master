@@ -1,0 +1,226 @@
+/*
+## Colors
+### Primary
+- Teal 500: hsl(179, 62%, 43%)
+- Green 400: hsl(71, 73%, 54%)
+
+### Neutral
+- Teal 100: hsl(204, 43%, 93%)
+- Gray 500: hsl(218, 22%, 67%)
+
+## Typography
+### Body Copy
+- Font size: 16px
+
+### Font
+- Family: [Karla](https://fonts.google.com/specimen/Karla)
+- Weights: 400, 700
+*/
+
+:root {
+  --primary-teal: hsl(179, 62%, 43%);
+  --primary-green: hsl(71, 73%, 54%);
+  --neutral-teal: hsl(204, 43%, 93%);
+  --neutral-gray: hsl(218, 22%, 67%);
+  --white: hsl(0, 0%, 100%);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--neutral-teal);
+  font-family: "Karla", sans-serif;
+}
+
+.main-container {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.heading-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 40px;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  background-color: var(--white);
+  gap: 18px;
+}
+
+.heading-card h1 {
+  font-size: 3.2rem;
+  color: var(--primary-teal);
+}
+
+.heading-card h2 {
+  font-size: 1.8rem;
+  color: var(--primary-green);
+}
+.heading-card__desc {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--neutral-gray);
+  line-height: 1.6;
+}
+
+.row-cards {
+  display: flex;
+  flex-direction: row;
+}
+
+.subscription-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 40px;
+  border-bottom-left-radius: 12px;
+  background-color: var(--primary-teal);
+  gap: 12px;
+}
+
+.subscription-card h2 {
+  font-size: 2rem;
+  color: var(--white);
+}
+
+.subscription-card__cost {
+  display: flex;
+  flex-direction: row;
+  margin-top: 6px;
+  font-size: 3.5rem;
+  font-weight: 500;
+  color: var(--white);
+  align-items: center;
+  gap: 13px;
+}
+
+.subscription-card__cost span {
+  font-size: 1.8rem;
+  font-weight: 300;
+  opacity: 0.5;
+}
+
+.subscription-card__desc {
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+  font-weight: 300;
+  color: var(--white);
+  opacity: 0.8;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 18px 0;
+  margin-bottom: 5px;
+  color: var(--white);
+  font-size: 1.7rem;
+  border-radius: 8px;
+  background-color: var(--primary-green);
+  border: none;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  font-family: "Karla", sans-serif;
+}
+
+.whyus-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 40px;
+  border-bottom-right-radius: 12px;
+  background-color: hsl(179, 47%, 52%);
+  gap: 12px;
+}
+
+.whyus-card h2 {
+  font-size: 2rem;
+  color: var(--white);
+}
+
+.whyus-card__desc {
+  list-style: none;
+  line-height: 1.5;
+  font-size: 1.5rem;
+  color: var(--white);
+  opacity: 0.6;
+}
+
+.attribution {
+  margin-top: 5px;
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  text-decoration: none;
+  color: hsl(228, 45%, 44%);
+}
+
+@media (max-width: 640px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .main-container {
+    max-width: 90%;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .heading-card h1 {
+    font-size: 1.8rem;
+  }
+
+  .heading-card h2 {
+    font-size: 1.4rem;
+  }
+
+  .heading-card__desc {
+    padding: 0;
+    font-size: 1.2rem;
+  }
+
+  .row-cards {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .subscription-card {
+    border-bottom-left-radius: 0;
+  }
+
+  .subscription-card h2 {
+    font-size: 1.8rem;
+  }
+
+  .subscription-card__desc {
+    font-size: 1.5rem;
+  }
+
+  .signup-btn {
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 15px 0;
+  }
+
+  .whyus-card {
+    border-bottom-left-radius: 12px;
+  }
+}
